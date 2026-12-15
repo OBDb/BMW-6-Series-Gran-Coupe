@@ -1,0 +1,8 @@
+command_id: 6F1.612.22586F|e=12,fc=1,f=2013-2019
+test_cases:
+- expected_values:
+    SERIES6GC_OIL_P: 99.9
+  response: 612F10562586F03E7
+- expected_values:
+    SERIES6GC_OIL_P: 102.3
+  response: 612F10562586F03FF
